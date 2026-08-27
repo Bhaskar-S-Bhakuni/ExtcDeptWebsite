@@ -1,8 +1,45 @@
 
 let nav = document.getElementById('navbar');
-
-
 nav.innerHTML = `
+
+<style>
+ 
+/* Navbar link styling */
+.navbar-nav .nav-link {
+    color: black; /* Default text color */
+    position: relative;
+    text-decoration: none; /* Remove default underline */
+    padding: 10px 15px;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Sliding line effect */
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px; /* Position the line just below the text */
+    width: 0%;
+    height: 3px;
+    background-color: #DC143C; /* Gold color */
+    transition: width 0.3s ease-in-out;
+    opacity: 0;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+    color: #DC143C; /* Change text color on hover */
+}
+
+/* Expand the line on hover */
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+    opacity: 1;
+}
+
+
+</style>
+
 <div class="container-fluid ">
       <div class="row d-none d-lg-block d-md-block">
         <nav class="navbar bgcol_pri navbar-expand-sm nav-hide ">
@@ -70,13 +107,17 @@ nav.innerHTML = `
               aria-label="Close"
             ></button>
           </div>
+
+
+         
+
           <div class="offcanvas-body">
-            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 offcanvas-nav">
+            <ul class="navbar-nav justify-content-end flex-grow-1">
               <li class="nav-item text-center">
-                <a class="nav-link active" aria-current="page" href="/index.html">HOME</a>
+                <a class="nav-link " aria-current="page" href="/index.html">Home</a>
               </li>
               <li class="nav-item text-center">
-                <a class="nav-link" href="/aboutus/aboutus.html">ABOUT US</a>
+                <a class="nav-link" href="/aboutus/aboutus.html">About Us</a>
               </li>
               <li class="nav-item dropdown text-center">
                 <a
@@ -85,14 +126,13 @@ nav.innerHTML = `
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  ACADEMICS <span class="badge bg-info">New</span>
+                  Academics <span class="badge bg-info">New</span>
                 </a>
                 <ul class="dropdown-menu">
                   <li>
                     <a class="dropdown-item" href="/academics/academic-calendar.html">Academic Calender</a>
                   </li>
-                  <li><a class="dropdown-item" href="https://www.dbit.in/timetable.html">Exam Timetable</a></li>
-                  <li><a class="dropdown-item" href="https://www.dbit.in/timetable.html">Timetable</a></li>
+                  <li><a class="dropdown-item" href="/academics/exam-calendar.html">Exam Timetable</a></li>
                   <li><a class="dropdown-item" href="/academics/syllabus.html">Syllabus</a></li>
                     <a class="dropdown-item" href="#"
                       >Academic Advisory Board</a
@@ -110,7 +150,7 @@ nav.innerHTML = `
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  FACULTY
+                  Faculty
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                 <li class="dropend drop-down">
@@ -163,7 +203,7 @@ nav.innerHTML = `
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  STUDENTS
+                  Students
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                   <li>
@@ -182,7 +222,7 @@ nav.innerHTML = `
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  EXAMINATION
+                  Examination
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                   <li>
@@ -217,9 +257,11 @@ nav.innerHTML = `
                 data-bs-toggle="dropdown"
                 aria-expanded="false"
               >
-                CO-CURRICULAR ACTIVITIES
+                Co-Curricular Activities
               </a>
               <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="/cocurricular/sankalpana2025.html">Sankalpana 2025</a></li>
+                <li><a class="dropdown-item" href="/cocurricular/events.html">Events & Competitions</a></li>
                 <li><a class="dropdown-item" href="/cocurricular/newsletter.html">Newsletter</a></li>
                 <li><a class="dropdown-item" href="/cocurricular/industrial_training.html">Industrial Visit</a></li>
                 <li class="dropend drop-down">
@@ -241,7 +283,7 @@ nav.innerHTML = `
                     </li>
                   </ul>
                 </li>
-                <li><a class="dropdown-item" href="/cocurricular/project.html">Project Exhibition</a></li>
+                <li><a class="dropdown-item" href="/cocurricular/project.html">Project Exhibition (Innovex)</a></li>
                
               </ul>
             </li>
@@ -254,7 +296,7 @@ nav.innerHTML = `
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                  PLACEMENT & INTERNSHIP <span class="badge bg-info">New</span>
+                  Placement & Internship <span class="badge bg-info">New</span>
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                   <li>
@@ -280,4 +322,3 @@ nav.innerHTML = `
      
 
     </header>`
-   

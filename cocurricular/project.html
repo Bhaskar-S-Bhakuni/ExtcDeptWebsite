@@ -23,6 +23,69 @@
     <!-- <link rel="stylesheet" href="../style/main.css" /> -->
     <title>DBIT EXTC</title>
     <!-- <script src="../temp.js" defer></script> -->
+     <style>
+  
+    .header-section {
+    position: relative;
+    width: 100%;
+    height: 200px; /* Adjust height as needed */
+    background: url('/assets/collegepic.webp') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+
+  }
+
+  .discover-box {
+    background-color: white;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: gold;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  h2{
+    color: #003366;
+  }
+
+.academic-calendar-table,
+.newsletter-table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  font-family: sans-serif;
+  background-color: #f5faff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.academic-calendar-table th,
+.academic-calendar-table td,
+.newsletter-table th,
+.newsletter-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.blue-header-row {
+  background-color: #003366;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Only body rows hover */
+.academic-calendar-table tbody tr:hover,
+.newsletter-table tbody tr:hover {
+  background-color: #e6f2ff;
+  transition: background-color 0.3s ease;
+}
+</style>
+
   </head>
   <body class="">
     <div id="navbar">
@@ -433,11 +496,33 @@
     </header>
     </div>
     <br />
+    <div class="header-section">
+      <div class="discover-box">
+        Discover EXTC
+        <br />
+        Activities
+      </div>
+    </div>
+
 
     <div class="container-fluid">
       <div class="container-fluid p-5">
+        <!-- Sankalpana 2025 Banner -->
+        <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 text-white" style="background: linear-gradient(135deg, #0b2545 0%, #1d4e89 100%);">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+            <div>
+              <span class="badge bg-warning text-dark px-3 py-1 rounded-pill mb-2 fw-bold text-uppercase">Flagship Competition</span>
+              <h3 class="fw-bold mb-1">Sankalpana 2025 - EXTC Project Competition</h3>
+              <p class="mb-0 text-white-50">Explore innovative student projects, working models, and event photo gallery from Sankalpana 2025.</p>
+            </div>
+            <a href="/cocurricular/sankalpana2025.html" class="btn btn-warning fw-bold px-4 py-2 text-dark">
+              View Sankalpana 2025 <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+
         <div class="main-head">
-          <div style="text-align: center; padding: 5px; font-family: sans-serif;" ><h1>PROJECT EXHIBITION</h1></div>
+          <div style="text-align: center; padding: 5px; font-family: sans-serif; color: #003366;" ><h1>PROJECT EXHIBITION</h1></div>
           <br><br>
           <p>
             The sixth edition of the Final Year Annual Project Exhibition <b>‘INNOVEX 2022’ </b> was presented by the​ final year students of DBIT on 13 April 2022. Mr. Sahil Gandhi, Manager - Central Depository Services (India) Limited (Batch 2005 DBIT Alumnus) was the Chief Guest for the event.  
@@ -461,14 +546,14 @@
         </div>
 
 
-        <div class="row justify-content-center text-center p-1 fw-bold">
+        <div class="academic-calendar-table">
           <p></p>
         </div>
         <div class="col">
-            <table class="table table-hover table-responsive shadow-lg"style="border-collapse: collapse; display: flex; align-items: center; justify-content: center;" border="0">
+            <table class="academic-calendar-table"style="border-collapse: collapse; display: flex; align-items: center; justify-content: center;" border="0">
               <tbody>
                 <tr class="table-dark">
-                  <td colspan="4">
+                  <td colspan="4" style=" background-color: #003366 ">
                     <p style="text-align: center"><strong>Innovex 2021</strong></p>
                   </td>
                 </tr>
@@ -556,10 +641,10 @@
             <p></p>
           </div>
           <div class="col">
-              <table class="table table-hover table-responsive shadow-lg" style="border-collapse: collapse; display: flex; align-items: center; justify-content: center;" border="0">
+              <table class="academic-calendar-table" style="border-collapse: collapse; display: flex; align-items: center; justify-content: center;" border="0">
                 <tbody>
                   <tr class="table-dark">
-                    <td colspan="4">
+                    <td colspan="4" style=" background-color: #003366 ">
                       <p style="text-align: center"><strong>Innovex 2020</strong></p>
                     </td>
                   </tr>
@@ -656,10 +741,10 @@
             <p></p>
           </div>
           <div class="col">
-            <table class="table table-hover table-responsive shadow-lg"style="border-collapse: collapse; display: flex; align-items: center; justify-content: center;" border="0">
+            <table class="academic-calendar-table"style="border-collapse: collapse; display: flex; align-items: center; justify-content: center;" border="0">
               <tbody>
                 <tr class="table-dark">
-                  <td colspan="4">
+                  <td colspan="4" style=" background-color: #003366 ">
                     <p style="text-align: center"><strong>Innovex 2019</strong></p>
                   </td>
                 </tr>
